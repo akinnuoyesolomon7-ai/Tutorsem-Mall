@@ -1,0 +1,6 @@
+{
+  "name": "TUTORSEM DIGITAL MALL",
+  "description": "Nigeria's premier digital commercial complex where businesses rent digital spaces and create online storefronts.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
